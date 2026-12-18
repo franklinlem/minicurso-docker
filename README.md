@@ -22,7 +22,7 @@ conforme os episódios saem.
 | # | Episódio | Vídeo | Código |
 |---|----------|-------|--------|
 | 1 | Por que Docker? Container, imagem e primeiros comandos | [assistir](https://www.youtube.com/watch?v=UatFbvZuKWc) | [episodio-01](episodio-01/) |
-| 2 | Dockerfile na prática: empacotando a API em Go | em breve | em breve |
+| 2 | Dockerfile na prática: empacotando a API em Go | em breve | [episodio-02](episodio-02/) |
 | 3 | Docker Compose: API + PostgreSQL juntos | em breve | em breve |
 | 4 | Volumes e redes: onde os dados moram | em breve | em breve |
 | 5 | Docker no dia a dia: depuração e limpeza | em breve | em breve |
