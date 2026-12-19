@@ -25,7 +25,7 @@ conforme os episódios saem.
 | 2 | Dockerfile na prática: empacotando a API em Go | [assistir](https://www.youtube.com/watch?v=dNesO1nUgkM) | [episodio-02](episodio-02/) |
 | 3 | Docker Compose: API + PostgreSQL juntos | [assistir](https://www.youtube.com/watch?v=mZdEcamPRW4) | [episodio-03](episodio-03/) |
 | 4 | Volumes e redes: onde os dados moram | [assistir](https://www.youtube.com/watch?v=zLRS8EIiIBE) | [episodio-04](episodio-04/) |
-| 5 | Docker no dia a dia: depuração e limpeza | em breve | em breve |
+| 5 | Docker no dia a dia: depuração e limpeza | em breve | [episodio-05](episodio-05/) |
 | 6 | Projeto final: stack completa pronta para deploy | em breve | em breve |
 
 ## Pré-requisitos
