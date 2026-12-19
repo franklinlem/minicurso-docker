@@ -26,7 +26,7 @@ conforme os episódios saem.
 | 3 | Docker Compose: API + PostgreSQL juntos | [assistir](https://www.youtube.com/watch?v=mZdEcamPRW4) | [episodio-03](episodio-03/) |
 | 4 | Volumes e redes: onde os dados moram | [assistir](https://www.youtube.com/watch?v=zLRS8EIiIBE) | [episodio-04](episodio-04/) |
 | 5 | Docker no dia a dia: depuração e limpeza | [assistir](https://www.youtube.com/watch?v=qVpx1RU3WNY) | [episodio-05](episodio-05/) |
-| 6 | Stack pronta para deploy | em breve | [episodio-06](episodio-06/) |
+| 6 | Stack pronta para deploy | [assistir](https://www.youtube.com/watch?v=ez-AKcy9aZw) | [episodio-06](episodio-06/) |
 
 ## Pré-requisitos
 
